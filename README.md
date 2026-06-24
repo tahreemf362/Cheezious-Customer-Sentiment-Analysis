@@ -37,6 +37,5 @@ This project utilizes Natural Language Processing (NLP) and sentiment analysis t
 ## 👤 Author
 **Tahreem Fatima**
  * *Software Engineering Student | Full Stack Developer | UI/UX Designer*
- * GitHub Profile
  * LinkedIn Profile : https://www.linkedin.com/in/tahreem-fatima-250550274/
 
